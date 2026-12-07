@@ -33,25 +33,29 @@ hud:
 hero:
     firstName: "Máximo"
     lastName: "Utrera"
-    tagline: "Computer engineer. I build distributed systems, cloud infrastructure and the occasional video game."
+    tagline: "Computer engineer. I build distributed systems, cloud infrastructure and agentic AI."
     dive: "Dive in"
     sub: "Take the submarine down"
 
 about:
     title: "About me"
     subtitle: "Computer Engineer developing reliable, cloud-native, AI-powered systems"
-    text: "Hello, my name is Máximo Utrera. I am a Computer Engineer with a passion for software development and a strong foundation in various programming languages and technologies. I have dedicated myself to honing my skills through academic courses, personal projects, and professional experiences, and I am committed to applying this knowledge to solve real-world problems and create innovative solutions."
+    text:
+        - "I'm Máximo Utrera, a Computer Engineer specializing in distributed systems and cloud infrastructure. I design scalable, fault-tolerant architectures, from service design and infrastructure as code to CI/CD and observability. I also build agentic AI systems with security at their core, through sandboxing, guardrails and least-privilege access."
+        - "When I want to disconnect and take a break, I enjoy making fun, creative games."
     portrait: "Máximo smiling on a boat over a lake"
     toolboxTitle: "What I work with"
     toolbox:
-        - label: "AI & Data"
-          items: ["Agentic AI", "LangGraph", "LangChain", "FastMCP", "Pandas", "NumPy", "Scikit-learn", "PyTorch", "TensorFlow"]
-        - label: "Cloud & Infrastructure"
-          items: ["AWS", "Docker", "Kubernetes", "Nomad", "Terraform", "CI/CD", "Jenkins", "Datadog", "Microservices", "RabbitMQ"]
-        - label: "Technologies"
-          items: ["Node", "Express", "FastAPI", "Spring Boot", "Gin Gonic"]
-        - label: "Databases"
-          items: ["PostgreSQL", "MySQL", "MongoDB", "Supabase", "AWS RDS", "DynamoDB"]
+        - label: "Architecture"
+          items: ["Distributed systems", "Event-driven", "Microservices", "Message brokers", "API design"]
+        - label: "Cloud & Platform"
+          items: ["AWS", "Kubernetes", "Terraform", "Docker", "CI/CD", "Observability tools", "Nomad"]
+        - label: "AI"
+          items: ["Agentic AI", "LangGraph", "MCP", "Amazon Bedrock", "LangChain", "PyTorch"]
+        - label: "Backend"
+          items: ["Node", "FastAPI", "Spring Boot", "REST", "Redis", "Nginx", "Kong", "AWS Lambda", "CDNs"]
+        - label: "Data"
+          items: ["PostgreSQL", "DynamoDB", "MongoDB", "MySQL"]
     photos:
         - "Fiubaton 2023, presenting our project on stage"
         - "Fiubaton 2023, winners of the AI challenge"

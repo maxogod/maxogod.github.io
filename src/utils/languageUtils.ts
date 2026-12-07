@@ -28,7 +28,7 @@ export interface Copy {
     hud: { pressure: string; sonar: string; sonarKey: string; gauge: string };
     hero: { firstName: string; lastName: string; tagline: string; dive: string; sub: string };
     about: {
-        title: string; subtitle: string; text: string; portrait: string;
+        title: string; subtitle: string; text: string[]; portrait: string;
         toolboxTitle: string; toolbox: { label: string; items: string[] }[];
         photos: string[];
     };

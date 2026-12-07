@@ -33,25 +33,29 @@ hud:
 hero:
     firstName: "Máximo"
     lastName: "Utrera"
-    tagline: "Ingeniero en informática. Construyo sistemas distribuidos, infraestructura cloud y, de vez en cuando, videojuegos."
+    tagline: "Ingeniero en informática. Construyo sistemas distribuidos, infraestructura cloud e IA agéntica."
     dive: "Sumergirse"
     sub: "Bajar con el submarino"
 
 about:
     title: "Sobre mí"
     subtitle: "Ingeniero en Informática desarrollando sistemas confiables, cloud-native y potenciados por IA"
-    text: "Hola, mi nombre es Máximo Utrera. Soy Ingeniero en Informática, con pasión por el desarrollo de software y una sólida base en varios lenguajes de programación y tecnologías. Me he dedicado a perfeccionar mis habilidades a través de cursos académicos, proyectos personales y experiencias profesionales, y estoy comprometido a aplicar este conocimiento para resolver problemas del mundo real y crear soluciones innovadoras."
+    text:
+        - "Soy Máximo Utrera, Ingeniero en Informática especializado en sistemas distribuidos e infraestructura cloud. Diseño arquitecturas escalables y tolerantes a fallos, desde el diseño de servicios y la infraestructura como código hasta CI/CD y observabilidad. También desarrollo sistemas agénticos de IA con foco en la seguridad, mediante sandboxing, guardrails y least-privilege access."
+        - "Cuando quiero desconectarme y tomarme un descanso, me gusta crear juegos divertidos y creativos."
     portrait: "Máximo sonriendo en un bote sobre un lago"
     toolboxTitle: "Con qué trabajo"
     toolbox:
-        - label: "IA y datos"
-          items: ["Agentic AI", "LangGraph", "LangChain", "FastMCP", "Pandas", "NumPy", "Scikit-learn", "PyTorch", "TensorFlow"]
-        - label: "Cloud e infraestructura"
-          items: ["AWS", "Docker", "Kubernetes", "Nomad", "Terraform", "CI/CD", "Jenkins", "Datadog", "Microservicios", "RabbitMQ"]
-        - label: "Tecnologías"
-          items: ["Node", "Express", "FastAPI", "Spring Boot", "Gin Gonic"]
-        - label: "Bases de datos"
-          items: ["PostgreSQL", "MySQL", "MongoDB", "Supabase", "AWS RDS", "DynamoDB"]
+        - label: "Arquitectura"
+          items: ["Sistemas distribuidos", "Event-driven", "Microservicios", "Message brokers", "Diseño de APIs"]
+        - label: "Cloud y plataforma"
+          items: ["AWS", "Kubernetes", "Terraform", "Docker", "CI/CD", "Herramientas de observabilidad", "Nomad"]
+        - label: "IA"
+          items: ["Agentic AI", "LangGraph", "MCP", "Amazon Bedrock", "LangChain", "PyTorch"]
+        - label: "Backend"
+          items: ["Node", "FastAPI", "Spring Boot", "REST", "Redis", "Nginx", "Kong", "AWS Lambda", "CDNs"]
+        - label: "Datos"
+          items: ["PostgreSQL", "DynamoDB", "MongoDB", "MySQL"]
     photos:
         - "Fiubaton 2023, presentando nuestro proyecto en el escenario"
         - "Fiubaton 2023, ganadores del desafío de inteligencia artificial"

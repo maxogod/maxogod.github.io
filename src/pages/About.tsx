@@ -212,7 +212,9 @@ const About = () => {
                     <div className="flex flex-col gap-10">
                         <div className="flex flex-col gap-4">
                             <p className="text-xl font-semibold text-glow">{text.about.subtitle}</p>
-                            <p className="max-w-[60ch] text-lg leading-relaxed text-foam/85">{text.about.text}</p>
+                            {text.about.text.map(paragraph => (
+                                <p key={paragraph} className="max-w-[60ch] text-lg leading-relaxed text-foam/85">{paragraph}</p>
+                            ))}
                         </div>
 
                         <div>
