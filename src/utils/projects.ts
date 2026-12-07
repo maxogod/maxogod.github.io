@@ -41,7 +41,7 @@ const processProjects = (data: ProjectsData): ProjectsByCategory => {
         result[category] = list.map(project => ({
             ...project,
             order: order.get(project.short_name ?? '') ?? Number.MAX_SAFE_INTEGER,
-            image: resolveImage(project.image),
+            images: (project.images || []).map(resolveImage),
             technologies: project.technologies || [],
             slug: slugify(project.name),
             category,

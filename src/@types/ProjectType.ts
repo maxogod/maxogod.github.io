@@ -7,7 +7,8 @@ interface ProjectType {
     /** Stable id used as the key in `project_order`; shared by a project repeated across sections. */
     short_name?: string;
     description: string;
-    image: string;
+    /** The first one is the card preview; the modal shows them all. */
+    images: string[];
     url: string;
     vid: string;
     technologies: string[];
@@ -15,7 +16,7 @@ interface ProjectType {
     more?: boolean;
 }
 
-/** A project after loading: image resolved, plus routing info. */
+/** A project after loading: images resolved, plus routing info. */
 export interface Project extends ProjectType {
     slug: string;
     category: CategoryId;

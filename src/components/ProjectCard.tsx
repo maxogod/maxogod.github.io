@@ -26,7 +26,7 @@ const ProjectCard = ({ project, featured = false, showCategory = false, onOpen }
                 className="group relative flex size-full flex-col overflow-hidden rounded-[22px] bg-midnight/55 text-left ring-1 ring-white/10 transition-[box-shadow,transform] duration-300 hover:-translate-y-1 hover:shadow-[0_0_0_1px_var(--color-glow),0_20px_50px_-18px_color-mix(in_oklab,var(--color-glow)_55%,transparent)] focus-visible:shadow-[0_0_0_1px_var(--color-glow)]">
                 <div className={`relative overflow-hidden bg-abyss ${featured ? 'aspect-[16/10] lg:aspect-auto lg:flex-1' : 'aspect-[16/10]'}`}>
                     <img
-                        src={project.image}
+                        src={project.images[0]}
                         alt=""
                         loading="lazy" decoding="async"
                         className="absolute inset-0 size-full object-cover transition-transform duration-700 group-hover:scale-[1.05]" />

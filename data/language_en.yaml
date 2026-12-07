@@ -82,6 +82,13 @@ projects:
     next: "Next project"
     builtWith: "Built with"
     position: "{n} of {total}"
+    previousImage: "Previous image"
+    nextImage: "Next image"
+    imagePosition: "Image {n} of {total}"
+    enlarge: "View full size"
+    zoomIn: "Zoom in"
+    zoomOut: "Zoom out"
+    closeImage: "Close image"
 
 contact:
     title: "Get in touch"

@@ -27,9 +27,9 @@ React 19 + TS strict, Vite, Tailwind 4 (no config; tokens in `src/index.css` `@t
 
 - Edit both files in the same order. Sections: `sys_projects`, `web_projects`, `datasci_projects`,
   `game_projects` (filters `sys`, `web`, `datasci`, `games`); a project may repeat across sections.
-- Required fields (`""`/`[]` when empty): `name`, `description`, `image` (`assets/x.jpg`, must exist in
-  `src/assets/`, ideally < 250 KB), `url`, `vid`, `technologies`. Each section ends with the GitHub card
-  marked `more: true`.
+- Required fields (`""`/`[]` when empty): `name`, `description`, `images` (`["assets/x.jpg", ...]`, each in
+  `src/assets/`, ideally < 250 KB; the first is the card preview, the modal shows all), `url`, `vid`,
+  `technologies`. Each section ends with the GitHub card marked `more: true`.
 - The first entry is the large featured card, so put the strongest first. Descriptions: impersonal,
   recruiter-ready, focused on architecture, infra and measurable results.
 - `description` is trusted raw HTML: `<br><br>` starts a paragraph, `<br>- ` a bullet; the first paragraph

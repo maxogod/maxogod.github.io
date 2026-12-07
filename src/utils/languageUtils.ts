@@ -37,6 +37,8 @@ export interface Copy {
         categories: Record<CategoryId, string>; short: Record<CategoryId, string>;
         open: string; loadMore: string; more: string; moreText: string; code: string; video: string;
         close: string; previous: string; next: string; builtWith: string; position: string;
+        previousImage: string; nextImage: string; imagePosition: string;
+        enlarge: string; zoomIn: string; zoomOut: string; closeImage: string;
     };
     contact: {
         title: string; text: string; github: string; linkedin: string;
